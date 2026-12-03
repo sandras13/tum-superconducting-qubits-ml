@@ -6,6 +6,20 @@
 
 Code, notebooks, and thesis documentation for **Machine Learning-Enhanced Qubit State Discrimination for Superconducting Quantum Processors**, submitted at the **Technical University of Munich (TUM)**, School of Natural Sciences (Physics), on **15.09.2026**.
 
+**Research Impact:** The research conducted as part of this Master's thesis contributed to **three scientific publications**: one paper presented at an at an A* conference and two additional preprints, both of which have also been submitted to top-tier research venues.
+
+1. **MCMit: Mid-Circuit Measurement Error Mitigation**  
+   Emmanouil Giortamis, Felix Gust, Aleksandra Świerkowska, **Sandra Stanković**, Innocenzo Fulginiti, Yanbin Chen, Xiaorang Guo, Benjamin Lienhard, Martin Schulz, Pramod Bhatotia. Presented at the *59th IEEE/ACM International Symposium on Microarchitecture (MICRO 2026)*.  
+   [arXiv:2604.25863](https://arxiv.org/abs/2604.25863)
+
+2. **Oraqle: An Empirical Analysis of Qubit Readout and Discriminators in Quantum Error Correction**  
+   Emmanouil Giortamis, Aleksandra Świerkowska, **Sandra Stanković**, Felix Gust, Benjamin Lienhard, Pramod Bhatotia. *arXiv preprint*, 2026. 
+   [arXiv:2608.01939](https://arxiv.org/abs/2608.01939)
+
+3. **Scalable Parameter Estimation of Open Quantum Systems Using Encoder-Decoder Architectures**  
+   **Sandra Stanković**, Shahram Dehdashti, Alonso Viladomat, Janis Nötzel, Jeanette Lorenz, Pramod Bhatotia. *arXiv preprint*, 2026.
+   [arXiv:2612.03352](https://arxiv.org/abs/2612.03352)
+
 ---
 
 ## Overview
