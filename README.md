@@ -4,7 +4,7 @@
 [![Domain](https://img.shields.io/badge/Domain-Quantum%20Computing%20%26%20ML-blueviolet)](#overview)
 [![Framework](https://img.shields.io/badge/Physics-QuTiP%20%26%20cQED-teal)](#core-pillars)
 
-Code, notebooks, and thesis documentation for **Machine Learning-Enhanced Qubit State Discrimination for Superconducting Quantum Processors**, submitted at the **Technical University of Munich (TUM)**, School of Natural Sciences (Physics), on **15.09.2026**[cite: 3, 4].
+Code, notebooks, and thesis documentation for **Machine Learning-Enhanced Qubit State Discrimination for Superconducting Quantum Processors**, submitted at the **Technical University of Munich (TUM)**, School of Natural Sciences (Physics), on **15.09.2026**.
 
 ---
 
