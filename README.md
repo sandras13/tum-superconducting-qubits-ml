@@ -45,4 +45,4 @@ This repository explores a **physics-informed and hardware-aware machine learnin
 | `alternative_model.py` | Alternative model architectures and comparative baselines (Part 2) |
 | `quantize_model.py` | Model quantization / hardware-efficiency utilities for resource-constrained inference (Part 2) |
 | `qec_decoding.py` | Quantum error correction (QEC) decoding experiments and soft-information integration (Part 3) |
-| `README.md` | Project overview and documentation[cite: 3, 4, 62, 73, 106, 109, 119, 121, 128, 136] |
+| `README.md` | Project overview and documentation |
